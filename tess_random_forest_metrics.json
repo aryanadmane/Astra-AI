@@ -1,0 +1,15 @@
+{
+    "accuracy": 0.8494623655913979,
+    "precision": 0.8440677966101695,
+    "recall": 0.867595818815331,
+    "f1_score": 0.8556701030927835,
+    "roc_auc": 0.9156305848772772,
+    "best_group_cv_roc_auc": 0.9088776806406477,
+    "training_records": 2233,
+    "testing_records": 558,
+    "training_tic_identifiers": 2112,
+    "testing_tic_identifiers": 528,
+    "overlapping_tic_identifiers": 0,
+    "positive_class_definition": "CP and KP",
+    "negative_class_definition": "FP"
+}

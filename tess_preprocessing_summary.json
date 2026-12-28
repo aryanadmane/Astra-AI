@@ -1,0 +1,61 @@
+{
+    "project": "ASTRA-AI",
+    "dataset": "TESS TOI Catalogue",
+    "original_records": 8183,
+    "original_columns": 65,
+    "prepared_records": 2791,
+    "prepared_columns": 12,
+    "unique_tic_identifiers": 2640,
+    "target_mapping": {
+        "CP": 1,
+        "KP": 1,
+        "FP": 0
+    },
+    "class_distribution": {
+        "1": 1437,
+        "0": 1354
+    },
+    "selected_features": [
+        "orbital_period",
+        "transit_duration",
+        "transit_depth",
+        "stellar_temperature",
+        "stellar_surface_gravity",
+        "stellar_radius",
+        "planet_radius",
+        "insolation_flux",
+        "equilibrium_temperature"
+    ],
+    "missing_values": {
+        "orbital_period": 29,
+        "transit_duration": 0,
+        "transit_depth": 0,
+        "stellar_temperature": 40,
+        "stellar_surface_gravity": 234,
+        "stellar_radius": 138,
+        "planet_radius": 135,
+        "insolation_flux": 50,
+        "equilibrium_temperature": 81
+    },
+    "invalid_values_converted_to_missing": {
+        "orbital_period": 0,
+        "transit_duration": 0,
+        "transit_depth": 0,
+        "planet_radius": 0,
+        "insolation_flux": 0,
+        "equilibrium_temperature": 0,
+        "stellar_temperature": 0,
+        "stellar_radius": 0
+    },
+    "complete_records": 2475,
+    "incomplete_records": 316,
+    "unique_host_stars": 2640,
+    "preprocessing_notes": [
+        "CP and KP mapped to positive class.",
+        "FP mapped to negative class.",
+        "PC, APC, FA and missing dispositions excluded.",
+        "Missing feature values retained for training-time imputation.",
+        "TIC identifier retained for group-based splitting.",
+        "No model training or test-set imputation performed."
+    ]
+}

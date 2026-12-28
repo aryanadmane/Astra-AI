@@ -1,0 +1,15 @@
+{
+    "project": "ASTRA-AI",
+    "dataset": "TESS TOI Catalogue",
+    "input_file": "D:\\ASTRA-AI\\02_Dataset\\TOI_2026.12.19_09.50.28.csv",
+    "model_file": "D:\\ASTRA-AI\\07_AI_Model\\saved_models\\astra_tess_random_forest.joblib",
+    "candidate_disposition": "PC",
+    "total_candidates_scored": 4787,
+    "unique_tic_identifiers": 4652,
+    "model_predicted_class_1": 2867,
+    "model_predicted_class_0": 1920,
+    "mean_model_score": 0.5530501704062416,
+    "median_model_score": 0.6083872349872348,
+    "highest_model_score": 0.9984285714285714,
+    "lowest_model_score": 0.0
+}
